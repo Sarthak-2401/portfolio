@@ -542,6 +542,24 @@ img {
   opacity: 0.85;
 }
 
+/* The transparent clip contains its own circular crop. Keep its full width
+   so the hands can cross the rim at the original portrait scale. */
+.avatar-inner.has-window-video {
+  overflow: visible;
+}
+
+.has-window-video .avatar-img {
+  /* Cover the rim without letting its bright stroke show through the hands. */
+  opacity: 1;
+  filter: brightness(85%) contrast(92%);
+  flex: 0 0 auto;
+  width: auto;
+  aspect-ratio: 16 / 9;
+  max-width: none;
+  position: relative;
+  z-index: 1;
+}
+
 .floating-badge {
   position: absolute;
   background: var(--bg-glass);

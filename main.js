@@ -6,6 +6,29 @@
 
 'use strict';
 
+// Some browsers decode VP9 but discard transparency. Check a single corner
+// before letting the video extend beyond the original circular crop.
+function initAvatarWindow() {
+  const video = document.querySelector('.avatar-img');
+  if (!video) return;
+  function checkAlpha() {
+    if (!video.currentSrc.endsWith('avatar-window.webm')) return;
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 1;
+    const ctx = canvas.getContext('2d');
+    if (!ctx) return;
+    ctx.drawImage(video, 0, 0, 8, 8, 0, 0, 1, 1);
+    if (ctx.getImageData(0, 0, 1, 1).data[3] < 10) {
+      video.parentElement.classList.add('has-window-video');
+    } else {
+      video.src = video.querySelector('source[type="video/mp4"]').src;
+    }
+  }
+  if (video.readyState >= 2) checkAlpha();
+  else video.addEventListener('loadeddata', checkAlpha, { once: true });
+}
+initAvatarWindow();
+
 /* ─── DOM READY ─── */
 /* ══════════════════════════════════════════════
    0. OVERRIDE SCROLL ON REFRESH
