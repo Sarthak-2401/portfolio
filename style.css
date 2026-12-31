@@ -320,7 +320,7 @@ img {
   z-index: 0;
 }
 
-.spline-container {
+.video-background {
   position: fixed;
   inset: 0;
   width: 100vw;
@@ -330,10 +330,15 @@ img {
   pointer-events: none; /* Allows the page content to remain clickable */
 }
 
-spline-viewer {
+.video-background video {
   width: 100%;
   height: 100%;
   display: block;
+  object-fit: cover;
+  max-height: 185vw;
+  position: absolute;
+  inset: 0;
+  margin: auto;
 }
 
 .hero-content {

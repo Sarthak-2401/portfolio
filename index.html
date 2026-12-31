@@ -21,9 +21,10 @@
   <div class="cursor" id="cursor"></div>
   <div class="cursor-follower" id="cursorFollower"></div>
 
-  <!-- Global Fixed Spline Background -->
-  <div class="spline-container">
-    <spline-viewer url="https://prod.spline.design/dEeLqHLeKHKBhNiM/scene.splinecode"></spline-viewer>
+  <!-- Fixed decorative background -->
+  <div class="video-background" aria-hidden="true">
+    <video id="background-video" muted loop playsinline preload="none"
+      poster="assets/background-poster.jpg" disablepictureinpicture></video>
   </div>
 
   <!-- Navbar -->
@@ -476,7 +477,6 @@
     <p class="footer-sub">AI/ML Explorer &amp; Full Stack Developer</p>
   </footer>
 
-  <script type="module" src="https://unpkg.com/@splinetool/viewer@1.12.90/build/spline-viewer.js"></script>
   <script src="main.js"></script>
 </body>
 

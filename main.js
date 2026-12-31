@@ -16,6 +16,7 @@ if (history.scrollRestoration) {
 window.scrollTo(0, 0);
 
 document.addEventListener('DOMContentLoaded', () => {
+  initBackgroundVideo();
   initCursor();
   initNavbar();
   initMobileMenu();
@@ -27,6 +28,29 @@ document.addEventListener('DOMContentLoaded', () => {
   initMagneticButtons();
   initSlideshows();
 });
+
+function initBackgroundVideo() {
+  const video = document.getElementById('background-video');
+  if (!video) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const network = navigator.connection;
+  function syncPlayback() {
+    if (document.hidden || motion.matches || network?.saveData) {
+      video.pause();
+      return;
+    }
+    if (!video.hasAttribute('src')) {
+      const compact = matchMedia('(max-width: 768px), (pointer: coarse)').matches;
+      video.src = compact ? 'assets/background-720p.mp4' : 'assets/background-1080p.mp4';
+    }
+    video.muted = true;
+    video.play().catch(() => { /* Autoplay restrictions leave the poster visible. */ });
+  }
+  motion.addEventListener('change', syncPlayback);
+  network?.addEventListener?.('change', syncPlayback);
+  document.addEventListener('visibilitychange', syncPlayback);
+  syncPlayback();
+}
 
 /* ══════════════════════════════════════════════
    1. CUSTOM CURSOR
