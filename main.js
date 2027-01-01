@@ -46,7 +46,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initParticles();
   initTyping();
   initScrollReveal();
-  initSkillBars();
   initFilter();
   initMagneticButtons();
   initSlideshows();
@@ -319,32 +318,46 @@ function initScrollReveal() {
 }
 
 /* ══════════════════════════════════════════════
-   7. SKILL BARS ANIMATION
-══════════════════════════════════════════════ */
-function initSkillBars() {
-  const bars = document.querySelectorAll('.bar-fill');
-  if (!bars.length) return;
-
-  const obs = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        const target = e.target.dataset.w;
-        e.target.style.width = target + '%';
-        obs.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.4 });
-
-  bars.forEach(b => obs.observe(b));
-}
-
-/* ══════════════════════════════════════════════
    8. PROJECT FILTER
 ══════════════════════════════════════════════ */
 function initFilter() {
   const btns = document.querySelectorAll('.filter-btn');
   const cards = document.querySelectorAll('.project-card');
-  if (!btns.length) return;
+  const toggle = document.getElementById('viewMoreProjects');
+  const collapse = document.getElementById('viewLessProjects');
+  const more = document.getElementById('moreProjects');
+  const toggleActions = document.getElementById('projectToggleActions');
+  const githubActions = document.getElementById('githubProjectsActions');
+  if (!btns.length || !toggle || !collapse || !more) return;
+
+  let filter = 'all';
+  let expanded = false;
+  const matches = card => filter === 'all' || card.dataset.category.split(' ').includes(filter);
+
+  function updateProjects(interacted = false) {
+    cards.forEach(card => {
+      card.hidden = !matches(card);
+      if (interacted && !card.hidden) card.classList.add('visible');
+    });
+    const hasMore = Array.from(more.querySelectorAll('.project-card')).some(matches);
+    more.hidden = !expanded || !hasMore;
+    toggleActions.hidden = expanded || !hasMore;
+    githubActions.hidden = !expanded;
+    toggle.setAttribute('aria-expanded', String(expanded));
+  }
+
+  toggle.addEventListener('click', () => {
+    expanded = true;
+    updateProjects(true);
+    collapse.focus({ preventScroll: true });
+  });
+
+  collapse.addEventListener('click', () => {
+    expanded = false;
+    updateProjects(true);
+    const focusTarget = toggleActions.hidden ? document.querySelector('.filter-btn.active') : toggle;
+    focusTarget?.focus();
+  });
 
   btns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -352,19 +365,13 @@ function initFilter() {
       btns.forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
 
-      const f = btn.dataset.filter;
-      cards.forEach(card => {
-        const cat = card.dataset.category;
-        const show = f === 'all' || cat === f;
-        if (show) {
-          card.classList.remove('hidden');
-          card.style.animation = 'fadeIn 0.4s ease forwards';
-        } else {
-          card.classList.add('hidden');
-        }
-      });
+      filter = btn.dataset.filter;
+      btns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      updateProjects(true);
     });
   });
+  btns.forEach(btn => btn.setAttribute('aria-pressed', String(btn.classList.contains('active'))));
+  updateProjects();
 }
 
 

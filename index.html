@@ -132,22 +132,69 @@
         <button class="filter-btn" data-filter="web">Web Dev</button>
       </div>
 
-      <div class="projects-grid">
-        <!-- Project 1 -->
-        <div class="project-card reveal-up" data-category="aiml">
+      <div class="projects-grid" id="featuredProjects">
+        <div class="project-card reveal-up" data-category="web">
           <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/Numo" target="_blank" rel="noopener noreferrer" aria-label="Numo GitHub repository">GitHub</a>
+            <a class="project-link" href="https://numo-demo.amplify.app/" target="_blank" rel="noopener noreferrer" aria-label="Numo live demo">Live demo</a>
+          </div>
           <div class="card-img">
             <div class="card-slideshow">
-              <img src="assets/medilineage/one.jpeg" alt="AI Health Tracker Snapshot 1" class="slide active">
-              <img src="assets/medilineage/two.jpeg" alt="AI Health Tracker Snapshot 2" class="slide">
-              <img src="assets/medilineage/three.jpeg" alt="AI Health Tracker Snapshot 3" class="slide">
-              <img src="assets/medilineage/four.jpeg" alt="AI Health Tracker Snapshot 4" class="slide">
-            </div>
-            <div class="card-overlay">
+              <img src="assets/Numo/01-sign-in.png" alt="Numo screenshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/Numo/02-inbox.png" alt="Numo screenshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Numo/03-compose.png" alt="Numo screenshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Numo/04-yana-expenses.png" alt="Numo screenshot 4" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Numo/05-scheduling.png" alt="Numo screenshot 5" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Numo/06-mobile.png" alt="Numo screenshot 6" class="slide" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="card-body">
-            <h3 class="card-title">AI Health Tracker (Genetic Insights)</h3>
+            <h3 class="card-title">Numo</h3>
+            <p class="card-desc" data-description="numo">A browser-based email platform where your phone number is your address. Features threaded conversations, OTP-based authentication, and reliable SMTP delivery. Built with React, Express, PostgreSQL, and Docker for modern messaging.</p>
+            <div class="card-tags"><span>React</span><span>Express</span><span>PostgreSQL</span><span>Docker</span></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="web aiml">
+          <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/Credia" target="_blank" rel="noopener noreferrer" aria-label="Credia GitHub repository">GitHub</a>
+            <a class="project-link" href="https://credia-demo.amplify.app/" target="_blank" rel="noopener noreferrer" aria-label="Credia live demo">Live demo</a>
+          </div>
+          <div class="card-img">
+            <div class="card-slideshow">
+              <img src="assets/Credia/01-overview.png" alt="Credia screenshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/Credia/02-credential-issued.png" alt="Credia screenshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Credia/03-document-verified.png" alt="Credia screenshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Credia/04-document-mismatch.png" alt="Credia screenshot 4" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Credia/05-resume-role-match.png" alt="Credia screenshot 5" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Credia/06-career-coaching.png" alt="Credia screenshot 6" class="slide" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Credia</h3>
+            <p class="card-desc" data-description="credia">A blockchain credential verifier with tamper-proof QR codes securing academic and professional records. Includes AI career analysis that scores resumes against job descriptions. Built with FastAPI, Solidity, and Hardhat for immutable, instant verification.</p>
+            <div class="card-tags"><span>FastAPI</span><span>Solidity</span><span>Hardhat</span><span>React</span></div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" data-category="aiml">
+          <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/MediLineage" target="_blank" rel="noopener noreferrer" aria-label="Medilineage GitHub repository">GitHub</a>
+            <a class="project-link" href="https://medilineage-demo.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Medilineage live demo">Live demo</a>
+          </div>
+          <div class="card-img">
+            <div class="card-slideshow">
+              <img src="assets/Medilineage/02-dashboard.webp" alt="Medilineage Snapshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/Medilineage/03-prediction.webp" alt="Medilineage Snapshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Medilineage/04-family.webp" alt="Medilineage Snapshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/Medilineage/06-analytics.webp" alt="Medilineage Snapshot 4" class="slide" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Medilineage</h3>
             <p class="card-desc">Unified platform storing health lineage. ML models predict risks for diseases like
               diabetes & cancer to enhance preventive healthcare.</p>
             <div class="card-tags">
@@ -156,18 +203,72 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
-        <div class="project-card reveal-up delay-1" data-category="web">
+        <div class="project-card reveal-up delay-2" data-category="web">
           <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/SnapSlide" target="_blank" rel="noopener noreferrer" aria-label="SnapSlide GitHub repository">GitHub</a>
+            <a class="project-link" href="https://snap-slide.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="SnapSlide live demo">Live demo</a>
+          </div>
           <div class="card-img">
             <div class="card-slideshow">
-              <img src="assets/file_system_simulator/one.png" alt="FS Simulator Snapshot 1" class="slide active">
-              <img src="assets/file_system_simulator/two.png" alt="FS Simulator Snapshot 2" class="slide">
-              <img src="assets/file_system_simulator/three.png" alt="FS Simulator Snapshot 3" class="slide">
-              <img src="assets/file_system_simulator/four.png" alt="FS Simulator Snapshot 4" class="slide">
-              <img src="assets/file_system_simulator/five.png" alt="FS Simulator Snapshot 5" class="slide">
+              <img src="assets/snapslide/one.png" alt="SnapSlide Snapshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/snapslide/two.png" alt="SnapSlide Snapshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/snapslide/three.png" alt="SnapSlide Snapshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/snapslide/four.png" alt="SnapSlide Snapshot 4" class="slide" loading="lazy" decoding="async">
             </div>
-            <div class="card-overlay">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">SnapSlide</h3>
+            <p class="card-desc">SnapSlide is an interactive vision-based puzzle game that captures real-time camera input, uses hand gesture recognition to select a frame, and transforms it into a dynamic, solvable tile puzzle—challenging players to think fast and achieve high scores through engaging, gesture-driven gameplay.</p>
+            <div class="card-tags">
+              <span>Python</span><span>OpenCV</span><span>Mediapipe</span><span>React</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects-actions" id="projectToggleActions">
+        <button class="btn btn-ghost" id="viewMoreProjects" type="button" aria-expanded="false" aria-controls="moreProjects">View more</button>
+      </div>
+
+      <div class="projects-grid projects-more" id="moreProjects" hidden>
+        <div class="project-card reveal-up" data-category="web">
+          <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/MultiLingual_Transpiler" target="_blank" rel="noopener noreferrer" aria-label="Multilingual Transpiler GitHub repository">GitHub</a>
+            <a class="project-link" href="https://multilingual-transpiler.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Multilingual Transpiler live demo">Live demo</a>
+          </div>
+          <div class="card-img">
+            <div class="card-slideshow">
+              <img src="assets/transpiler_snapshots/one.png" alt="Transpiler Snapshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/transpiler_snapshots/two.png" alt="Transpiler Snapshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/transpiler_snapshots/three.png" alt="Transpiler Snapshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/transpiler_snapshots/four.png" alt="Transpiler Snapshot 4" class="slide" loading="lazy" decoding="async">
+              <img src="assets/transpiler_snapshots/five.png" alt="Transpiler Snapshot 5" class="slide" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Multilingual Transpiler</h3>
+            <p class="card-desc">Developed a multilingual transpiler that translates code across languages such as C++, Java, and Python using tokenization and an intermediate representation, enabling consistent and maintainable cross-language code generation.</p>
+            <div class="card-tags">
+              <span>Python</span><span>C++</span><span>Tailwind CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up delay-1" data-category="web">
+          <div class="card-glow"></div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/Sarthak-2401/FileSystemSimulator" target="_blank" rel="noopener noreferrer" aria-label="File System Simulator GitHub repository">GitHub</a>
+            <span class="project-link" aria-disabled="true" title="No deployment link is published in this repository">Live demo</span>
+          </div>
+          <div class="card-img">
+            <div class="card-slideshow">
+              <img src="assets/file_system_simulator/one.png" alt="FS Simulator Snapshot 1" class="slide active" loading="lazy" decoding="async">
+              <img src="assets/file_system_simulator/two.png" alt="FS Simulator Snapshot 2" class="slide" loading="lazy" decoding="async">
+              <img src="assets/file_system_simulator/three.png" alt="FS Simulator Snapshot 3" class="slide" loading="lazy" decoding="async">
+              <img src="assets/file_system_simulator/four.png" alt="FS Simulator Snapshot 4" class="slide" loading="lazy" decoding="async">
+              <img src="assets/file_system_simulator/five.png" alt="FS Simulator Snapshot 5" class="slide" loading="lazy" decoding="async">
             </div>
           </div>
           <div class="card-body">
@@ -179,51 +280,11 @@
             </div>
           </div>
         </div>
+      </div>
 
-        <!-- Project 3 -->
-        <div class="project-card reveal-up delay-2" data-category="web">
-          <div class="card-glow"></div>
-          <div class="card-img">
-            <div class="card-slideshow">
-              <img src="assets/snapslide/one.png" alt="SnapSlide Snapshot 1" class="slide active">
-              <img src="assets/snapslide/two.png" alt="SnapSlide Snapshot 2" class="slide">
-              <img src="assets/snapslide/three.png" alt="SnapSlide Snapshot 3" class="slide">
-              <img src="assets/snapslide/four.png" alt="SnapSlide Snapshot 4" class="slide">
-            </div>
-            <div class="card-overlay">
-            </div>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">SnapSlide</h3>
-            <p class="card-desc">SnapSlide is an interactive vision-based puzzle game that captures real-time camera input, uses hand gesture recognition to select a frame, and transforms it into a dynamic, solvable tile puzzle—challenging players to think fast and achieve high scores through engaging, gesture-driven gameplay.</p>
-            <div class="card-tags">
-              <span>Python</span><span>OpenCV</span><span>Mediapipe</span><span>React</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card reveal-up" data-category="web">
-          <div class="card-glow"></div>
-          <div class="card-img">
-            <div class="card-slideshow">
-              <img src="assets/transpiler_snapshots/one.png" alt="Transpiler Snapshot 1" class="slide active">
-              <img src="assets/transpiler_snapshots/two.png" alt="Transpiler Snapshot 2" class="slide">
-              <img src="assets/transpiler_snapshots/three.png" alt="Transpiler Snapshot 3" class="slide">
-              <img src="assets/transpiler_snapshots/four.png" alt="Transpiler Snapshot 4" class="slide">
-              <img src="assets/transpiler_snapshots/five.png" alt="Transpiler Snapshot 5" class="slide">
-            </div>
-            <div class="card-overlay">
-            </div>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">Multi-lingual Transpiler</h3>
-            <p class="card-desc">Developed a multilingual transpiler that translates code across languages such as C++, Java, and Python using tokenization and an intermediate representation, enabling consistent and maintainable cross-language code generation.</p>
-            <div class="card-tags">
-              <span>Python</span><span>C++</span><span>Tailwind CSS</span>
-            </div>
-          </div>
-        </div>
+      <div class="projects-actions" id="githubProjectsActions" hidden>
+        <button class="btn btn-ghost" id="viewLessProjects" type="button" aria-expanded="true" aria-controls="moreProjects">View less</button>
+        <a class="btn btn-primary" href="https://github.com/Sarthak-2401" target="_blank" rel="noopener noreferrer">More on GitHub</a>
       </div>
     </div>
   </section>
@@ -280,96 +341,117 @@
     <div class="container">
       <div class="section-tag reveal-up">Expertise</div>
       <h2 class="section-title center reveal-up">Tech <span class="accent">Stack</span></h2>
-
+      <p class="skills-intro reveal-up">My toolkit for full-stack development, applied AI, and building reliable applications.</p>
       <div class="skills-grid">
-
-        <div class="skills-category reveal-up">
+        <article class="skills-category reveal-up">
           <div class="skills-cat-header">
-            <span class="skills-cat-icon">🖥️</span>
-            <h3>Programming &amp; Web</h3>
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></svg>
+            </span>
+            <h3>Languages</h3>
           </div>
-          <div class="skill-bars">
-            <div class="skill-row"><span>Python / Java</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="90"></div>
-              </div><span class="pct">90%</span>
-            </div>
-            <div class="skill-row"><span>C/C++</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="85"></div>
-              </div><span class="pct">85%</span>
-            </div>
-            <div class="skill-row"><span>JavaScript / React</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="88"></div>
-              </div><span class="pct">88%</span>
-            </div>
-            <div class="skill-row"><span>HTML / CSS</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="92"></div>
-              </div><span class="pct">92%</span>
-            </div>
-          </div>
-        </div>
+          <ul class="tech-list">
+            <li>Python</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>TypeScript</li>
+            <li>SQL</li>
+            <li>C</li>
+            <li>Solidity</li>
+          </ul>
+        </article>
 
-        <div class="skills-category reveal-up delay-1">
+        <article class="skills-category reveal-up delay-1">
           <div class="skills-cat-header">
-            <span class="skills-cat-icon">🧠</span>
-            <h3>AI / ML &amp; Data</h3>
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 9v11"/></svg>
+            </span>
+            <h3>Full Stack Development</h3>
           </div>
-          <div class="skill-bars">
-            <div class="skill-row"><span>TensorFlow / Scikit-Learn</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="85"></div>
-              </div><span class="pct">85%</span>
-            </div>
-            <div class="skill-row"><span>NumPy / Pandas</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="88"></div>
-              </div><span class="pct">88%</span>
-            </div>
-            <div class="skill-row"><span>NLP / spaCy</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="80"></div>
-              </div><span class="pct">80%</span>
-            </div>
-            <div class="skill-row"><span>MediaPipe / OpenCV</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="75"></div>
-              </div><span class="pct">75%</span>
-            </div>
-          </div>
-        </div>
+          <ul class="tech-list">
+            <li>React.js</li>
+            <li>Next.js</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>Flask</li>
+            <li>FastAPI</li>
+            <li>SQLAlchemy</li>
+          </ul>
+        </article>
 
-        <div class="skills-category reveal-up delay-2">
+        <article class="skills-category reveal-up delay-2">
           <div class="skills-cat-header">
-            <span class="skills-cat-icon">🔧</span>
-            <h3>Tools, APIs &amp; DBs</h3>
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v6m0 8v6M2 12h6m8 0h6M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg>
+            </span>
+            <h3>AI &amp; Data</h3>
           </div>
-          <div class="skill-bars">
-            <div class="skill-row"><span>Flask / FastAPI</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="82"></div>
-              </div><span class="pct">82%</span>
-            </div>
-            <div class="skill-row"><span>MongoDB / MySQL</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="88"></div>
-              </div><span class="pct">88%</span>
-            </div>
-            <div class="skill-row"><span>Git / GitHub</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="90"></div>
-              </div><span class="pct">90%</span>
-            </div>
-            <div class="skill-row"><span>VS Code / Jupyter</span>
-              <div class="bar">
-                <div class="bar-fill" data-w="95"></div>
-              </div><span class="pct">95%</span>
-            </div>
-          </div>
-        </div>
+          <ul class="tech-list">
+            <li>Machine Learning</li>
+            <li>NLP</li>
+            <li>TensorFlow</li>
+            <li>Keras</li>
+            <li>scikit-learn</li>
+            <li>spaCy</li>
+            <li>NumPy</li>
+            <li>Pandas</li>
+            <li>OpenCV</li>
+          </ul>
+        </article>
 
+        <article class="skills-category reveal-up">
+          <div class="skills-cat-header">
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3ZM20 2v4m-2-2h4"/></svg>
+            </span>
+            <h3>Generative AI</h3>
+          </div>
+          <ul class="tech-list">
+            <li>LLMs</li>
+            <li>RAG</li>
+            <li>Embeddings</li>
+            <li>LangChain</li>
+            <li>LangGraph</li>
+            <li>Ollama</li>
+            <li>Prompt Engineering</li>
+          </ul>
+        </article>
+
+        <article class="skills-category reveal-up delay-1">
+          <div class="skills-cat-header">
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+            </span>
+            <h3>Databases</h3>
+          </div>
+          <ul class="tech-list">
+            <li>PostgreSQL</li>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+            <li>SQLite</li>
+            <li>Redis</li>
+          </ul>
+        </article>
+
+        <article class="skills-category reveal-up delay-2">
+          <div class="skills-cat-header">
+            <span class="skills-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>
+            </span>
+            <h3>Tools &amp; Platforms</h3>
+          </div>
+          <ul class="tech-list">
+            <li>Docker</li>
+            <li>Docker Compose</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>GitHub Actions</li>
+            <li>Hardhat</li>
+            <li>pytest</li>
+            <li>Razorpay</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
